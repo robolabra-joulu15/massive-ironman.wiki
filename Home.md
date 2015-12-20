@@ -11,9 +11,8 @@ English version below.
 
 Paja sijaitsee Exactumin alapajassa, Unicafen vieressä. (BK107)
 
-* Ke 16.12. klo 13-15
-* To 17.12. klo 14-16
-* Pe 18.12. klo 12-14
+* Ma 21.12. klo 12-14
+* Ti 22.12. klo 12-14
 
 ## Ohjeita
 
@@ -70,9 +69,8 @@ In english:
 
 Workshop is located in Exactum, next to Unicafe. (BK107)
 
-* Wednesday 16.12. at 13-15
-* Thursday 17.12. at 14-16
-* Friday 18.12. at 12-14
+* Monday 21.12. at 12-14
+* Tuesday 22.12. at 12-14
 
 ## Instructions
 
