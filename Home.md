@@ -11,8 +11,7 @@ English version below.
 
 Paja sijaitsee Exactumin alapajassa, Unicafen vieressä. (BK107)
 
-* Ma 21.12. klo 12-14
-* Ti 22.12. klo 12-14 (poikkeuksellisesti TKO-älyn opiskelijatila Gurulassa, DK115)
+* Ma 28.12. klo 12-14
 
 ## Ohjeita
 
