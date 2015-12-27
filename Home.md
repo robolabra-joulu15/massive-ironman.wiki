@@ -68,8 +68,7 @@ In english:
 
 Workshop is located in Exactum, next to Unicafe. (BK107)
 
-* Monday 21.12. at 12-14
-* Tuesday 22.12. at 12-14
+* Monday 28.12. at 12-14
 
 ## Instructions
 
