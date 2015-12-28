@@ -9,7 +9,7 @@ English version below.
 
 # Ohjauspaja
 
-Paja sijaitsee Exactumin alapajassa, Unicafen vieressä. (BK107)
+Paja sijaitsee Exactumin yläpajassa 2. kerroksessa. (B221)
 
 * Ma 28.12. klo 12-14
 
@@ -66,7 +66,7 @@ In english:
 
 # Guidance
 
-Workshop is located in Exactum, next to Unicafe. (BK107)
+Workshop is located in Exactum 2nd floor. (B221)
 
 * Monday 28.12. at 12-14
 
