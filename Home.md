@@ -1,4 +1,4 @@
-English version below.
+English version down below.
 
 # Tervetuloa! Neljä vaihetta menestykseen
 
@@ -53,6 +53,10 @@ Kurssin suorittamiseen vaaditaan:
 * Koodin sekä robotin rakenteen suunnittelu, toiminnan dokumentointi ja testaaminen
 * Lyhyen viikottaisen raportin kirjoittaminen
 * Robotin esittely muille osallistujille kurssin lopussa
+
+# Materiaalia josta voi olla hyötyä
+
+* [epävirallinen LejOS manuaali](http://www.kramirez.net/Robotica/Material/Presentaciones/LEJOS-EBOOK.pdf) (kiitos löydöstä [JaakkoV](https://github.com/JaakkoV))
 
 -----------------
 In english:
@@ -110,3 +114,8 @@ To complete the course you need to:
 * Planning, documenting and testing the program and the robot
 * Writing short weekly reports
 * Demonstraiting your robot to the rest of the srudents and instructors at the end of the course
+
+
+# Material which can be useful for the course
+
+* [un-official LejOS manual](http://www.kramirez.net/Robotica/Material/Presentaciones/LEJOS-EBOOK.pdf) (found by [JaakkoV](https://github.com/JaakkoV))
