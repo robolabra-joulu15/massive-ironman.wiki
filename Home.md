@@ -7,6 +7,12 @@ English version down below.
 3. ???
 4. Opintopisteitä
 
+# Demotilaisuudet
+
+Tulevalla viikolla järjestetetään useampi demotilaisuus, jossa esitellään harjoitustöitä.
+
+Ilmoittautuminen tapahtuu [Doodlen](http://doodle.com/poll/yxehxuin7w3kznzg) kautta. Merkitse nimen kohdalle myös opiskelijanumerosi tai GitHub-tunnuksesi.
+
 # Ohjauspaja
 
 Paja sijaitsee Exactumin yläpajassa 2. kerroksessa. (B221)
