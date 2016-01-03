@@ -17,9 +17,8 @@ Ilmoittautuminen tapahtuu [Doodlen](http://doodle.com/poll/yxehxuin7w3kznzg) kau
 
 Paja sijaitsee Exactumin yläpajassa 2. kerroksessa. (B221)
 
-* Ma 28.12. klo 12-14
-* Ti 29.12. klo 12-14
-* Ke 30.12. klo 12-14
+* Ma 04.1. klo 12-14
+* Ti 05.1. klo 12-14
 
 ## Ohjeita
 
@@ -80,9 +79,8 @@ In english:
 
 Workshop is located in Exactum 2nd floor. (B221)
 
-* Monday 28.12. at 12-14
-* Tuesday 29.12. at 12-14
-* Wednesday 30.12. at 12-14
+* Monday 04.1. at 12-14
+* Tuesday 05.1. at 12-14
 
 ## Instructions
 
