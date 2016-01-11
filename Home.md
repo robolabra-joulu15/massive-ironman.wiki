@@ -18,10 +18,6 @@ Robotteja voi palauttaa seuraavina ajankohtina Linkkiin (C221):
 
 Paja sijaitsee Exactumin yläpajassa 2. kerroksessa. 
 
-Robottikittien palautus:
-* Ma 11.1. klo 12-15 (C221)
-* Ti 12.1. klo 12-15 (C221)
-* To 14.1. klo 12-15 (C221)
 
 ## Ohjeita
 
@@ -78,14 +74,10 @@ In english:
 3. ???
 4. Get credit
 
-# Guidance
+# Returning robot kit
 
-Workshop is located in Exactum 2nd floor.
-
-Robot return date"
-* Monday 11.1. at 12-15 (C221)
-* Tuesday 12.1. at 12-15 (C221)
-* Thursday 14.1. at 12-15 (C221)
+* Tuesday 12.1. at 12-14 (C221)
+* Thursday 14.1. at 13-15 (C221)
 
 ## Instructions
 
