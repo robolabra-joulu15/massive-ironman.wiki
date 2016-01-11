@@ -7,11 +7,12 @@ English version down below.
 3. ???
 4. Opintopisteitä
 
-# Demotilaisuudet
+# Robottien palautus
 
-Tulevalla viikolla järjestetetään useampi demotilaisuus, jossa esitellään harjoitustöitä.
+Robotteja voi palauttaa seuraavina ajankohtina Linkkiin (C221):
 
-Ilmoittautuminen tapahtuu [Doodlen](http://doodle.com/poll/yxehxuin7w3kznzg) kautta. Merkitse nimen kohdalle myös opiskelijanumerosi tai GitHub-tunnuksesi.
+* Ti 12-14
+* To 13-15
 
 # Ohjauspaja
 
