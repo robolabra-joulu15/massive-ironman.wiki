@@ -15,10 +15,9 @@ Ilmoittautuminen tapahtuu [Doodlen](http://doodle.com/poll/yxehxuin7w3kznzg) kau
 
 # Ohjauspaja
 
-Paja sijaitsee Exactumin yläpajassa 2. kerroksessa. (B221)
+Paja sijaitsee Exactumin yläpajassa 2. kerroksessa. 
 
-* Ma 04.1. klo 12-14
-* Ti 05.1. klo 12-14
+Robottikittien palautus Ma 11.1. klo 12-15 (C221)
 
 ## Ohjeita
 
@@ -77,10 +76,9 @@ In english:
 
 # Guidance
 
-Workshop is located in Exactum 2nd floor. (B221)
+Workshop is located in Exactum 2nd floor.
 
-* Monday 04.1. at 12-14
-* Tuesday 05.1. at 12-14
+Robot return date Monday 11.1. at 12-15 (C221)
 
 ## Instructions
 
